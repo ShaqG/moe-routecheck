@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "moe-routecheck"
+version = "0.1.0"
+description = "Differential correctness tests for MoE dispatch and combine"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+moe-routecheck = "moe_routecheck.routing:main"
+moe-roundtrip = "moe_routecheck.roundtrip:main"
+
+[tool.setuptools.packages.find]
+include = ["moe_routecheck*"]
