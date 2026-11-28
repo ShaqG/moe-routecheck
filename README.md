@@ -1,8 +1,8 @@
 # MoE RouteCheck
 
-A command-line correctness checker for MoE routing. It compares dispatch and weighted combine with an independent CPU reference. The two-rank check sends token rows over a real collective, applies an expert-specific transform, and verifies the returned output for each original token.
+English · [简体中文](README.zh-CN.md)
 
-MoE 算子校验工具。用合成输入检查 token 重排、专家归属、跨卡往返和加权回收。所有检查均可作为命令行任务运行，无需模型权重。
+A command-line correctness checker for MoE routing. Synthetic inputs exercise token re-ordering, expert assignment, the cross-rank round trip, and weighted combine, and every result is compared against an independent CPU reference. The two-rank check sends token rows over a real collective, applies an expert-specific transform, and verifies the returned output for each original token. All checks run as command-line tasks and need no model weights.
 
 ## Run from a clone
 
